@@ -1,0 +1,5 @@
+{
+  "name": "DevGuard AI",
+  "description": "A comprehensive developer tool suite featuring AI-powered code analysis, API testing, and automated security vulnerability scanning using Gemini 3.",
+  "requestFramePermissions": []
+}
