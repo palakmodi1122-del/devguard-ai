@@ -1,17 +1,10 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# DevGuard AI
 
-# Run and deploy your AI Studio app
-
-This contains everything you need to run your app locally.
-
-View your app in AI Studio: https://ai.studio/apps/8b11c94f-e9e3-44f5-9074-93c8345d154c
+DevGuard AI is a comprehensive developer tool suite combining AI-powered code analysis, an API tester, and automated security vulnerability scanning, all powered by Gemini 3. It includes a command palette, project settings, documentation, and sidebar navigation — built as a React/Vite app to help developers analyze, test, and secure their codebases.
 
 ## Run Locally
 
-**Prerequisites:**  Node.js
-
+**Prerequisites:** Node.js
 
 1. Install dependencies:
    `npm install`
